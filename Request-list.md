@@ -42,17 +42,17 @@
 	- `POST`: Set the **_active-light_** bit
 	- `DELETE`: Clear the **_active-light_** bit
 
-- _/zone_light**_num_**/_**_zone_name_**
+- _/zone_light_**_num_**/**_zone_name_**
 	Change the light level **_num_** of the selected zone
 	The light level must be specified in the body in JSON formate (EX: {"value": 27})
 
 	- `PUT`: Set the new light level in the file that contain the value dictionary
 
-- _/zone_light_threshold**_num_**/_**_zone_name_**
+- _/zone_light_threshold_**_num_**/**_zone_name_**
 	Change the light threshold **_num_** of the selected zone
 	The light threshold must be specified in the body in JSON formate (EX: {"value": 27})
 
 	- `PUT`: Set the new light threshold in the file that contain the value dictionary
 
-- _/lora
+- _/lora_
 	- `POST`: Only used for sending sensor data
