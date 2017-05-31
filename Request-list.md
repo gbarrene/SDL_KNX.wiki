@@ -36,7 +36,7 @@
 	- `POST`: Set the light to the disired level in the zone specified in the URL
 	- `DELETE`: Turn off the lights in the zone
 
-- _/active_light
+- _/active_light_
 	Set or clear the **_active-light_** bit. Active-light mode command the light brightness with the LORA sensor in the lab.
 
 	- `POST`: Set the **_active-light_** bit
